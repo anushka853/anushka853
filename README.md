@@ -1,44 +1,34 @@
- Hi, I'm Anushka Baliya
+# Hi, I'm Anushka Baliya 👋
 
- Computer Science & Engineering Student | Full-Stack Developer | AI/ML Enthusiast
+### Computer Science Student | Full-Stack Developer | AI/ML Enthusiast
 
- B.Tech in Computer Science & Engineering at **NIT Silchar (2024–2028)**.
- Passionate about software development, problem-solving, and building real-world applications using modern technologies.
- Interested in Full-Stack Development, Machine Learning, NLP, Computer Vision and Large Language Models.
- LeetCode Problems Solved | Winner of Data Strata Hackathon 2026.
- Continuously learning and exploring new technologies.
- NSS Volunteer and Technical Fest Event Management Volunteer.
- 
- Technical Skills
-**Programming Languages**
+🎓 B.Tech in Computer Science & Engineering at NIT Silchar.
 
-`C++` `C` `Python` `JavaScript`
+💻 Passionate about building practical software solutions, solving DSA problems, and exploring AI-powered applications.
 
-**Web Development**
+🏆 Winner of Data Strata Hackathon 2026 and Bech Ke Dikhao 2025.
 
-React.js Node.js Express.js MongoDB HTML CSS MERN Stack
+🚀 Currently exploring Full-Stack Development, Machine Learning, NLP and LLM applications.
 
-Machine Learning & AI
+### 🛠️ Tech Stack
 
-Scikit-learn Classification Regression PCA Feature Engineering Model Evaluation NLP Computer Vision LLMs Gemini AI
+**Languages:** C++, C, Python, JavaScript
 
-Databases
+**Web Development:** React.js, Node.js, Express.js, MongoDB
 
-SQL MySQL MongoDB
+**Databases:** MySQL, SQL, MongoDB
 
-Data Analysis
+**AI/ML:** Scikit-learn, NumPy, Pandas, Matplotlib, Gemini AI
 
-NumPy Pandas Matplotlib Seaborn
+**Tools:** Git, GitHub, VS Code, Jupyter Notebook, Google Colab, Figma
+ent.
 
-Tools & Platforms
+### 📫 Connect With Me
 
-Git GitHub VS Code Jupyter Notebook Google Colab Figma
-## 📫 Let's Connect
-
-- 💼 **LinkedIn:** [Anushka Baliya](https://www.linkedin.com/in/anushkabaliya)
-- 🐙 **GitHub:** [anushka853](https://github.com/anushka853)
-- 📧 **Email:** [anushkabaliya27@gmail.com](mailto:anushkabaliya27@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/anushkabaliya)
+- [GitHub](https://github.com/anushka853)
+- Email: anushkabaliya27@gmail.com
 
 ---
 
-⭐ *Always learning, building, and solving problems. Thanks for visiting my profile!*
+⭐ Thanks for visiting my profile!
