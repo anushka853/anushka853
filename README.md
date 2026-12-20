@@ -1,16 +1,44 @@
-## Hi there 👋
+ Hi, I'm Anushka Baliya
 
-<!--
-**anushka853/anushka853** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Computer Science & Engineering Student | Full-Stack Developer | AI/ML Enthusiast
 
-Here are some ideas to get you started:
+ B.Tech in Computer Science & Engineering at **NIT Silchar (2024–2028)**.
+ Passionate about software development, problem-solving, and building real-world applications using modern technologies.
+ Interested in Full-Stack Development, Machine Learning, NLP, Computer Vision and Large Language Models.
+ LeetCode Problems Solved | Winner of Data Strata Hackathon 2026.
+ Continuously learning and exploring new technologies.
+ NSS Volunteer and Technical Fest Event Management Volunteer.
+ 
+ Technical Skills
+**Programming Languages**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`C++` `C` `Python` `JavaScript`
+
+**Web Development**
+
+React.js Node.js Express.js MongoDB HTML CSS MERN Stack
+
+Machine Learning & AI
+
+Scikit-learn Classification Regression PCA Feature Engineering Model Evaluation NLP Computer Vision LLMs Gemini AI
+
+Databases
+
+SQL MySQL MongoDB
+
+Data Analysis
+
+NumPy Pandas Matplotlib Seaborn
+
+Tools & Platforms
+
+Git GitHub VS Code Jupyter Notebook Google Colab Figma
+## 📫 Let's Connect
+
+- 💼 **LinkedIn:** [Anushka Baliya](https://www.linkedin.com/in/anushkabaliya)
+- 🐙 **GitHub:** [anushka853](https://github.com/anushka853)
+- 📧 **Email:** [anushkabaliya27@gmail.com](mailto:anushkabaliya27@gmail.com)
+
+---
+
+⭐ *Always learning, building, and solving problems. Thanks for visiting my profile!*
