@@ -14,12 +14,13 @@
 
 ## 👩‍💻 About Me
 
-- 🎓 Pursuing B.Tech in Computer Science & Engineering at NIT Silchar.
-- 💡 Experienced in building web applications and AI-powered projects.
-- 🧠 Solved **450+ Data Structures and Algorithms problems** on LeetCode.
-- 🏆 Winner of Data Strata Hackathon 2026.
-- 🌱 Continuously learning and exploring new technologies.
-- 🤝 NSS Volunteer and Technical Fest Event Management Volunteer.
+- Pursuing B.Tech in Computer Science & Engineering at NIT Silchar.
+- Experienced in building web applications and AI-powered projects.
+- Solved **450+ Data Structures and Algorithms problems** on LeetCode.
+- Winner of Data Strata Hackathon 2026.
+- Winner of Bech Ke Dikhao Event conducted by Techno 2025.
+- Continuously learning and exploring new technologies.
+- NSS Volunteer and Technical Fest Event Management Volunteer.
 
 ---
 
@@ -55,7 +56,7 @@
 - 💼 **LinkedIn:** [Anushka Baliya](https://www.linkedin.com/in/anushkabaliya)
 - 🐙 **GitHub:** [anushka853](https://github.com/anushka853)
 - 📧 **Email:** [anushkabaliya27@gmail.com](mailto:anushkabaliya27@gmail.com)
-- 💻 **LeetCode:** anushka_baliya(https://leetcode.com/u/anushka_baliya/)
+- 💻 **LeetCode:** (https://leetcode.com/u/anushka_baliya/)
   
 
 ---
