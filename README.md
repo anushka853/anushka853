@@ -27,7 +27,7 @@ ent.
 
 - [LinkedIn](https://www.linkedin.com/in/anushkabaliya)
 - [GitHub](https://github.com/anushka853)
-- Email: anushkabaliya27@gmail.com
+-  anushkabaliya27@gmail.com
 
 ---
 
